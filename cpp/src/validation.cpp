@@ -10,3 +10,9 @@
 // Return a categorized Error before any DNS lookup or socket operation. Keep
 // parsing policy in the CLI and address classification in target_parser.cpp.
 #include "port_scanner/validation.hpp"
+
+namespace port_scanner {
+
+Result<ScanOptions> validate_options(const CliArguments& arguments);
+
+} // namespace port_scanner
