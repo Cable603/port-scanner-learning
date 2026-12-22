@@ -30,7 +30,7 @@ public:
 private:
     // Vector is the initial representation because scans are bounded and reports
     // traverse results in order. It remains private so the ADT can evolve.
-    std::vector<ProbeResult> results_;
+    std::vector<ProbeResult> results;
 };
 
 } // namespace port_scanner
